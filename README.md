@@ -12,10 +12,11 @@ BCA student focused on Python, full-stack web development, APIs, mobile developm
 - **AI Chatbot with Memory** — Python, Streamlit, OpenRouter API, SQLite
 - **Atmos Weather App** — JavaScript, OpenWeather API, Vercel, Local Storage
 - **Flutter Calculator UI** — Flutter, Dart
+- **[Full-Stack Learning Journey](https://github.com/anshBajpaiCodes/fullStackJourneyProjects)** — HTML5, CSS3, Flexbox
 
 ## 🛠️ Skills
 **Languages:** Python, Java, JavaScript, Dart  
-**Web:** HTML5, CSS3, Responsive Design  
+**Web:** HTML5, CSS3, Flexbox, Responsive Design  
 **Frameworks:** Flutter, Streamlit  
 **APIs & Database:** REST/HTTP APIs, SQLite, SQL, OpenRouter API, OpenWeather API  
 **Tools:** Git, GitHub, VS Code, OOP, DBMS, Vercel
